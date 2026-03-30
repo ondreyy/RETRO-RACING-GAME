@@ -4,7 +4,7 @@ Jednoduchá závodní hra, kde se hráč musí vyhýbat ostatním autům a získ
 
 V Options lze vidět Controls či si resetovat High Score nebo nastavit Fullscreen.
 
-
+2026: Upravená do podoby původního záměru.
 
 © 2021/2026
 
